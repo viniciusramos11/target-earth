@@ -17,7 +17,7 @@ Target Earth v1 tracks **two** sites, strictly **one MGRS tile per AOI** (no mul
 
 - [ ] **Milestone 0 — Scaffold & Bootstrap** *(in progress: scaffold created; AWS bootstrap not yet applied)*
   - Create both repos (`target-earth` and `target-earth-infra`), CI skeletons, docs, and `bootstrap/` Terraform.
-  - Generate `.terraform.lock.hcl` for all 5 platforms in `target-earth-infra`.
+  - [x] Generate `.terraform.lock.hcl` for all 5 platforms in `target-earth-infra`.
   - Run local first apply for `bootstrap/` (S3 state bucket, GitHub OIDC provider, IAM roles, AWS Budget SNS alert).
   - Configure GitHub Actions repository variables and confirm SNS email subscription.
 - [ ] **Milestone 1 — Data Exploration & AOI Verification**
