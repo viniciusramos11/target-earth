@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Build / Frontend
+dist/
+node_modules/
+
+# OS / Environment
+.DS_Store
+.env
+.env.*
+
+# Geospatial / Raster artifacts
+*.tif
+*.tiff
+*.webp
